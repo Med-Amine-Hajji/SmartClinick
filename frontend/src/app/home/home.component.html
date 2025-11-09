@@ -1,0 +1,123 @@
+<body class="bg-gradient-to-r from-blue-100 to-purple-100">
+  <header class="header-gradient">
+    <div class="header-text-section">
+      <h1> Medical Services</h1>
+      <h2><span class="highlight">Your Health,</span> Enhanced by US</h2>
+      <p><strong>
+        Experience smarter healthcare with intelligent diagnostics and real-time doctor interaction.
+      </strong></p>
+      <p>
+ 
+      </p>
+      <a href="/all-Doctors" *ngIf="isPatientLoggedIn || isDoctorLoggedIn">Get Started →</a>
+      <a href="/pharmacy/prescription" *ngIf="isPharmacyLoggedIn">Get Started →</a>
+      <a href="/login" *ngIf="!isPatientLoggedIn && !isDoctorLoggedIn && !isPharmacyLoggedIn">Log In →</a>
+    </div>
+    <div class="header-image-container">
+      <img
+        src="../../assets/imgs/HLlogoNew.png"
+        alt="AI Medical Assistant"
+        class="header-image"
+      />
+    </div>
+  </header>
+
+  <section>
+    <div class="grid-container">
+      <div>
+        <h2>Smarter Healthcare Starts Here:</h2>
+        <h3 class="sub-title">Empower patients with AI-driven support.</h3>
+        <p>
+          Our system combines real-time doctor communication, AI diagnosis, lab report interpretation, and drug recommendations into one seamless platform.
+        </p>
+        <p>
+          <strong>We bring accessible, intelligent care right to your screen.</strong>
+        </p>
+        <p>
+          Whether you're seeking quick insights, tracking prescriptions, or chatting with a doctor — our tools are designed to improve outcomes and save time.
+        </p>
+      </div>
+      <div class="rounded-lg">
+        <img
+          src="../../assets/imgs/heallink2.png"
+          alt="Medical AI Dashboard"
+        />
+      </div>
+    </div>
+  </section>
+
+
+  <section>
+    <div class="grid-container">
+      <div>
+        <h2>Our Approach to Smart Healthcare</h2>
+        <p>
+          We use a patient-first approach, blending AI tools with human expertise to provide reliable, clear, and fast healthcare support.
+        </p>
+        <ul>
+          <li>Upload & analyze lab reports instantly</li>
+          <li>Ask questions through a smart chatbot</li>
+          <li>Book appointments with real doctors</li>
+          <li>Track symptoms and prescriptions</li>
+        </ul>
+      </div>
+      <div class="rounded-lg">
+        <img
+          src="../../assets/imgs/healforme.PNG"
+          alt="AI and Doctor Collaboration"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What Users Are Saying</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <p class="italic">
+          "The lab report interpretation is amazing! It explained everything in plain English. I felt like I finally understood my health."
+        </p>
+        <p class="font-semibold author">- Nour B.</p>
+      </div>
+      <div class="testimonial-card">
+        <p class="italic">
+          "The chatbot helped me understand symptoms I was experiencing. It's like having a doctor in my pocket."
+        </p>
+        <p class="font-semibold author">- Karim D.</p>
+      </div>
+      <div class="testimonial-card">
+        <p class="italic">
+          "I used it when my medication was out of stock and got helpful alternatives instantly. Saved me a trip to the pharmacy."
+        </p>
+        <p class="font-semibold author">- Fatima Z.</p>
+      </div>
+    </div>
+  </section>
+
+<section id="enroll" class="py-5 bg-light text-center" *ngIf="!isPatientLoggedIn && !isDoctorLoggedIn && !isPharmacyLoggedIn">
+  <div class="container">
+    <h2 class="display-5 fw-bold mb-4 text-primary">Join Us Today</h2>
+    <p class="lead text-muted mb-5">
+      Discover AI-powered medical services that are simple, fast, and always available.
+    </p>
+
+    <div class="row justify-content-center g-4 text-center">
+      <!-- Doctor Signup -->
+      <div class="col-md-5">
+        <div class="card h-100 shadow-sm border-0 rounded-4 p-4">
+          <h4 class="text-success fw-bold mb-3">👩‍⚕️ Sign Up as a Doctor</h4>
+          <p class="text-muted mb-4">
+            Manage your availability, connect with patients, and provide expert medical care enhanced by AI tools.
+          </p>
+          <a href="/doctor-signup" class="btn btn-success w-100 fw-semibold">Join as Doctor</a>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+
+</body>
+<app-footer></app-footer>
